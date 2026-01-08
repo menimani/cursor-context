@@ -1,0 +1,31 @@
+# Cursor IDE – Search Exclusions
+# Necessary entries only
+
+# Git
+.git/
+
+# Build / deps
+target/
+node_modules/
+build/
+dist/
+coverage/
+.vite/
+.mvn/
+
+# Build outputs
+**/*.class
+**/*.jar
+**/*.war
+
+# Env files
+**/.env
+**/.env.*
+
+# Logs
+*.log
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml

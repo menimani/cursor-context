@@ -1,0 +1,23 @@
+# Ignore everything by default
+*
+
+# Root files
+!.cursorignore
+!.gitignore
+!AGENTS.md
+!LICENSE
+!README.md
+
+# Git hooks
+!.githooks/
+!.githooks/pre-commit
+
+# Agent docs
+!docs/
+!docs/agent/
+!docs/agent/core-overview.md
+!docs/agent/core-repo-structure.md
+!docs/agent/rule-policy-git.md
+!docs/agent/rule-policy-verification.md
+!docs/agent/rule-separation-backend.md
+!docs/agent/rule-separation-frontend.md
